@@ -169,10 +169,9 @@
 
         asignarEvento('cambioContraseña1', 'Se realiza cambio de contraseña y se le indica al usuario, se valida el acceso.');
         asignarEvento('desbloqueoContraseña', 'Se realiza el desbloqueo de usuario y se le indica al usuario, se valida el acceso.');
-        asignarEvento('revisarBloqueos', 'Se realiza revisión en base de datos y no se encuentran bloqueos, se procede con cierre de ticket.');
         asignarEvento('entregaInformacion', 'Código de Cierre: FATE\nSolución de ticket: Entrega de información\n\n');
-        asignarEvento('extensionDennise', 'Buen día estimada,\n\nJunto con saludar solicitamos su autorización para extender vigencia de cuenta, adicional solicitamos por favor nos indique fecha de la misma.\n\n');
-        asignarEvento('sistemModif', 'Buen día\n\nPor favor su apoyo con la modificación del sistema según el correo de arrastre.\n\n');
+        asignarEvento('extensionDennise', 'Buen día estimada,\n\nJunto con saludar solicitamos su autorización para la creación y/o extención de la cuenta solicitada en correo de arrastre, adicional solicitamos por favor nos indique fecha de la misma.\n\n');
+        asignarEvento('aprobSergio', 'Buen día estimado,\n\nPor favor su apoyo con aprobación de la licencia del sistema según se solicita en el correo de arrastre.\n\n');
         asignarEvento('sistemIntegracion', 'Buen día\n\nPor favor su ayuda con la integración del paciente según el correo de arrastre.\n\n');
         asignarEvento('cambioPassCorreo', 'Buen día\n\nSe le informa que se realiza el cambio de contraseña para el correo de (Nombre usuario)\n\nCorreo: \nContraseña: \n\nPor favor, recuerde cambiar la contraseña en el próximo inicio de sesión para garantizar la seguridad de su cuenta\n\n');
         asignarEvento('extensionCorreo', 'Buen día\n\nSe le informa que se realiza la extensión de cuenta para el correo de (Nombre usuario)\n\nCorreo: \nContraseña: \n\nPor favor, recuerde cambiar la contraseña en el próximo inicio de sesión para garantizar la seguridad de su cuenta.\n\n');
@@ -180,6 +179,15 @@
         asignarEvento('roaming', 'Estimado,\n\nPara poder continuar con su requerimiento es necesario que indique la siguiente información:\n\n- Número de la línea:\n- Fecha inicial:\n- Fecha final:\n\n');
         asignarEvento('googleDrive', 'Buen día\n\nJunto con saludar se le informa lo siguiente: Por políticas de Ciberseguridad...');
         asignarEvento('caServiceDesk', 'Buenas tardes\n\nPara poder continuar con su requerimiento es necesario la siguiente información...');
+        
+        // -- Plantillas de Contacto para CDC
+
+        asignarEvento('saludo', 'Junto con saludar,\n\nLe informamos que hemos recibido correctamente su solicitud relacionada con [breve descripcion del caso].\nNos encontramos revisando los antecedentes entregados y estaremos realizando las validaciones correspondientes para brindarle una respuesta a la brevedad posible.\n\nEn caso de requerir infomración adicional, nos pondremos en contacto con usted.');
+        asignarEvento('seguimiento', 'Junto con saludar,\n\nQueremos informarle que continuamos trabajando en la gestión de su solicitud relacionada con [descripcion del caso].\nActualmente nos encontramos realizando las validaciones necesarias con el área correspondiente para avanzar en la solución requerida.\n\nAgradecemos su comprensión y le mantendremos informado(a) sobre cualquier novedad o avance relevante. Quedamos atentos ante cualquier consulta adicional.');
+        asignarEvento('solicitudInfoAdicional', 'Estimad@ [Nombre usuario]\n\nJunto con saludar, para continuar con la gestión de su requerimiento necesitamos contar con la siguiente información:\n\n• [Dato solicitado 1]\n• [Dato solicitado 2]\n• [Dato solicitado 3]\n\nAgradecemos nos pueda proporcionar estaos datos para avanzar con la atención de su caso.\nQuedamos atentos a su respuesta.');
+        asignarEvento('cierreExitoso', 'Estimad@ [Nombre usuario]\n\nJunto con saludar, le informamos que las actividades relacionadas con su solicitud han sido ejecutadas correctamente. De acuerdo con las validaciones realizadas, el requerimiento ha sido gestionado de forma satisfactoria, por lo que procederemos al cierre del caso.\n\nSi presenta alguna novedad adicional o requiere apoyo complementario, no dude en contactarnos nuevamente.\nMuchas gracias por su tiempo y colaboración.');
+        asignarEvento('cierreFaltaRespuesta', 'Estimad@ [Nombre usuario]\n\nJunto con saludar, intentamos contactarlo para continuar con la gestión de su requerimiento; sin embargo, no hemos recibido respuesta a nuestras solicitudes de información.\nConsiderando lo anterior, procederemos al cierre de la atención. No obstante, si requiere retomar la gestión, puede generar un nuevo contacto indicando los antecedentes del caso.\n\nQuedamos disponibles para apoyarle en futuras solicitudes.');
+        asignarEvento('seguimientoCompromiso', 'Estimad@ [Nombre usuario]\n\nJunto con saludar, le informamos que su solicitud continúa siendo gestionada por nuestro equipo.\n\n(Breve descricion de lo que esta pendiente)\n\nAgradecemos su paciencia y comprensión.');
 
 
 
